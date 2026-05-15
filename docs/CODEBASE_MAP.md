@@ -15,6 +15,8 @@ Demonstrate a minimal Python CLI that prints a greeting. The goal is not product
 | `docs/` | Human- and agent-oriented documentation |
 | `docs/CODEBASE_MAP.md` | This architecture map |
 | `docs/MCP_SETUP.md` | How core tools were connected via MCP (Practice 2) |
+| `.cursor/rules/project-context.mdc` | Always-on pointer to this map and MCP docs |
+| `.cursor/rules/github-issues-mcp.mdc` | Prefer GitHub MCP over `gh`/curl for issues & PRs in chat |
 
 ## Entry points
 

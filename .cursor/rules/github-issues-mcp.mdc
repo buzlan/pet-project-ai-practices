@@ -1,0 +1,12 @@
+---
+description: Use GitHub MCP for issues and PRs in this repo — not gh/curl by default
+globs:
+alwaysApply: true
+---
+
+When the user asks about **GitHub issues, pull requests, comments, labels, or repo metadata** for this project (or any repo they name in the question):
+
+1. **First** use the configured **GitHub MCP** tools (e.g. `list_issues`, `issue_read`, `search_issues`, PR-related tools as appropriate).
+2. **Do not** use the `gh` CLI, `curl` to `api.github.com`, or other terminal shortcuts **unless** the user explicitly asks for a shell command or MCP is clearly unavailable / failing.
+
+If the owner/repo is ambiguous, infer it from `git remote` for this workspace before calling MCP tools.
