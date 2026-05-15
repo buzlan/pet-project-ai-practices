@@ -1,0 +1,11 @@
+---
+description: Project context — always-on guidance for AI in this repo
+globs:
+alwaysApply: true
+---
+
+For detailed architecture, see `docs/CODEBASE_MAP.md`.
+
+When changing structure, update `docs/CODEBASE_MAP.md` in the same change.
+
+MCP and IDE integrations are documented in `docs/MCP_SETUP.md`.
